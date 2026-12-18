@@ -1,26 +1,24 @@
 {
   "id": "./",
-  "name": "Madina Agriculture Farm",
-  "short_name": "Madina Farm",
-  "description": "Madina Agriculture Farm - Agriculture and Land Measurement.",
+  "name": "Madina Eazy Area",
+  "short_name": "Eazy Area",
+  "description": "Madina Eazy Area - GPS Land Measurement and Mapping",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
-  "theme_color": "#176b3a",
+  "theme_color": "#228B22",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     },
     {
-      "src": "./icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }
